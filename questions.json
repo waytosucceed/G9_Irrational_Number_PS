@@ -1,0 +1,236 @@
+{
+  "heading": "G9_Irrational Numbers",
+  "topics": [
+    {
+        "heading": "Irrational Numbers",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "The decimal expansion of ",
+      { "fraction": { "whole": "", "numerator": 7, "denominator": 8 } },
+      " is:"
+    ],
+    "options": [
+      { "text": "0.875" },
+      { "text": "0.78" },
+      { "text": "0.<span style='text-decoration: overline;'>8</span>" },
+      { "text": "Non-terminating" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Which fraction has a terminating decimal expansion?",
+    "options": [
+      { "fraction": { "whole": "", "numerator": 4, "denominator": 9 } },
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 11 } },
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 16 } },
+      { "fraction": { "whole": "", "numerator": 7, "denominator": 13 } }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "A decimal that goes on forever without repeating is called ________.",
+    "options": [
+      { "text": "Terminating" },
+      { "text": "Repeating" },
+      { "text": "Non-terminating repeating" },
+      { "text": "Non-terminating non-repeating" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Which statement is correct?",
+    "options": [
+      { "text": "All non-terminating decimals are irrational" },
+      { "text": "All repeating decimals are rational" },
+      { "text": "All irrational numbers are terminating" },
+      { "text": "All real numbers are irrational" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Identify the type of decimal expansion of 0.625:",
+    "options": [
+      { "text": "Non-terminating repeating" },
+      { "text": "Non-terminating non-repeating" },
+      { "text": "Terminating" },
+      { "text": "Irrational" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Identify the type of decimal expansion of 0.444…:",
+    "options": [
+      { "text": "Terminating" },
+      { "text": "Non-terminating repeating" },
+      { "text": "Non-terminating non-repeating" },
+      { "text": "Irrational" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "The decimal expansion of √3 is:",
+    "options": [
+      { "text": "Terminating" },
+      { "text": "Repeating" },
+      { "text": "Non-terminating non-repeating" },
+      { "text": "Rational" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "The decimal expansion of 0.2 is non-terminating.",
+    "options": [
+      { "text": "Correct" },
+      { "text": "Incorrect" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "The decimal expansion of 0.121212… is non-terminating repeating.",
+    "options": [
+      { "text": "Correct" },
+      { "text": "Incorrect" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which fraction gives a terminating decimal?",
+    "options": [
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 7 } },
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 8 } },
+      { "fraction": { "whole": "", "numerator": 7, "denominator": 9 } },
+      { "fraction": { "whole": "", "numerator": 4, "denominator": 11 } }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which decimal is non-terminating non-repeating?",
+    "options": [
+      { "text": "0.333…" },
+      { "text": "0.1010010001…" },
+      { "text": "0.125" },
+      { "text": "0.75" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which of the following is rational?",
+    "options": [
+      { "text": "π" },
+      { "text": "√7" },
+      { "text": "0.777…" },
+      { "text": "√2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "The decimal expansion of 0.125 is non-terminating.",
+    "options": [
+      { "text": "Correct" },
+      { "text": "Incorrect" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "The rational form of 0.666… is:",
+    "options": [
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 3 } },
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 3 } },
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 4 } },
+      { "fraction": { "whole": "", "numerator": 6, "denominator": 10 } }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "The decimal expansion of ",
+      { "fraction": { "whole": "", "numerator": 7, "denominator": 8 } },
+      " is:"
+    ],
+    "options": [
+      { "text": "0.875 (terminating)" },
+      { "text": "0.875 (repeating)" },
+      { "text": "0.87 (terminating)" },
+      { "text": "0.875… (non-terminating)" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Which statement is true?",
+    "options": [
+      { "text": "All non-terminating decimals are irrational" },
+      { "text": "All irrational numbers repeat" },
+      { "text": "Non-terminating repeating decimals are rational" },
+      { "text": "Terminating decimals are irrational" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Which number has a non-terminating non-repeating decimal expansion?",
+    "options": [
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 5 } },
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 7 } },
+      { "text": "√11" },
+      { "text": "0.25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Which decimal can be converted into a rational number?",
+    "options": [
+      { "text": "√2" },
+      { "text": "π" },
+      { "text": "0.888…" },
+      { "text": "0.010010001…" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "A rational number is irrational if:",
+    "options": [
+      { "text": "Its decimal terminates" },
+      { "text": "Its decimal repeats" },
+      { "text": "Its decimal does not terminate and does not repeat" },
+      { "text": "It is negative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "If x = 12.22, then 100x − x = ____.",
+    "options": [
+      { "text": "1209.78" },
+      { "text": "1210" },
+      { "text": "1222" },
+      { "text": "1200" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+
+      }
+  ]
+}
